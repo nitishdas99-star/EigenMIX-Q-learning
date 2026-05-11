@@ -1,0 +1,44 @@
+Statistical Summary: run_153.csv
+=================================
+Reference technique: EigenMIX-QL
+Comparison techniques: EAC-TD3, TPN, NASH-QL, HetUp-QL
+Rows: 13, Columns: 6
+Replicate values detected: no
+
+Comparison: EigenMIX-QL vs EAC-TD3
+  Primary finding: paired_t_test is not statistically significant (raw p=0.337476, corrected p=1).
+  Observed difference favors the reference technique. Mean difference=67641.8, median difference=0.459224.
+  Effect size (cohens_dz): 0.277095
+  Normality check (Shapiro-Wilk): p=5.16115e-07. Differences may deviate from normality.
+  Paired t-test assumption: paired differences should be approximately normal.
+  Wilcoxon assumption: more robust under non-normal paired differences.
+
+Comparison: EigenMIX-QL vs TPN
+  Primary finding: paired_t_test is not statistically significant (raw p=0.338102, corrected p=1).
+  Observed difference favors the reference technique. Mean difference=51085.1, median difference=0.0925086.
+  Effect size (cohens_dz): 0.276722
+  Normality check (Shapiro-Wilk): p=5.15781e-07. Differences may deviate from normality.
+  Paired t-test assumption: paired differences should be approximately normal.
+  Wilcoxon assumption: more robust under non-normal paired differences.
+
+Comparison: EigenMIX-QL vs NASH-QL
+  Primary finding: paired_t_test is not statistically significant (raw p=0.337271, corrected p=1).
+  Observed difference favors the reference technique. Mean difference=64869.4, median difference=-0.0583724.
+  Effect size (cohens_dz): 0.277218
+  Normality check (Shapiro-Wilk): p=5.13866e-07. Differences may deviate from normality.
+  Paired t-test assumption: paired differences should be approximately normal.
+  Wilcoxon assumption: more robust under non-normal paired differences.
+
+Comparison: EigenMIX-QL vs HetUp-QL
+  Primary finding: paired_t_test is not statistically significant (raw p=0.338264, corrected p=1).
+  Observed difference favors the reference technique. Mean difference=51275.4, median difference=0.114727.
+  Effect size (cohens_dz): 0.276626
+  Normality check (Shapiro-Wilk): p=5.19291e-07. Differences may deviate from normality.
+  Paired t-test assumption: paired differences should be approximately normal.
+  Wilcoxon assumption: more robust under non-normal paired differences.
+
+Global tests
+  - friedman_test: significant, p=0.0208593. Computed successfully.
+  - repeated_measures_anova: not significant, p=0.417847. Computed successfully.
+  - chi_square_contingency: not significant, p=NA. Skipped: data appears continuous (non-integer metric values).
+  - two_proportion_z_test: not significant, p=NA. Skipped: denominator information not provided in metric-style CSV.

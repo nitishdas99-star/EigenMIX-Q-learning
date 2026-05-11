@@ -1,0 +1,5 @@
+source_file,test_name,statistic,raw_p_value,corrected_p_value,alpha,significant,alternative,assumptions,notes
+run_190.csv,friedman_test,24.448,6.49452052670338e-05,6.49452052670338e-05,0.05,True,two-sided,Non-parametric repeated-measures test across techniques.,Computed successfully.
+run_190.csv,repeated_measures_anova,1.040088384889312,0.3964107092797362,0.3964107092797362,0.05,False,two-sided,Repeated-measures ANOVA assumptions include normality/sphericity.,Computed successfully.
+run_190.csv,chi_square_contingency,,,,0.05,False,two-sided,Only valid for non-negative count/frequency data.,Skipped: negative values detected.
+run_190.csv,two_proportion_z_test,,,,0.05,False,two-sided,Requires successes/trials count data with denominators.,Skipped: denominator information not provided in metric-style CSV.

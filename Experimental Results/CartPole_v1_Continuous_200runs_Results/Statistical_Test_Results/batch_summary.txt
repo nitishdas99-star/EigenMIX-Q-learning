@@ -1,0 +1,25 @@
+Batch Statistical Summary
+=========================
+CSV files discovered: 200
+CSV files successfully processed: 200
+CSV files skipped: 0
+
+Strongest significant findings (by corrected p-value):
+- run_111.csv: EigenMIX-QL vs EAC-TD3 (shapiro_wilk), p_corr=2.05409e-06, mean_diff=67439.5
+- run_111.csv: EigenMIX-QL vs TPN (shapiro_wilk), p_corr=2.05409e-06, mean_diff=48868.6
+- run_111.csv: EigenMIX-QL vs NASH-QL (shapiro_wilk), p_corr=2.05409e-06, mean_diff=64348.7
+- run_111.csv: EigenMIX-QL vs HetUp-QL (shapiro_wilk), p_corr=2.05409e-06, mean_diff=55670.7
+- run_190.csv: EigenMIX-QL vs EAC-TD3 (shapiro_wilk), p_corr=2.05516e-06, mean_diff=67415.8
+- run_190.csv: EigenMIX-QL vs TPN (shapiro_wilk), p_corr=2.05516e-06, mean_diff=51901.4
+- run_190.csv: EigenMIX-QL vs NASH-QL (shapiro_wilk), p_corr=2.05516e-06, mean_diff=64767.4
+- run_190.csv: EigenMIX-QL vs HetUp-QL (shapiro_wilk), p_corr=2.05516e-06, mean_diff=50495.5
+- run_153.csv: EigenMIX-QL vs EAC-TD3 (shapiro_wilk), p_corr=2.05546e-06, mean_diff=67641.8
+- run_153.csv: EigenMIX-QL vs TPN (shapiro_wilk), p_corr=2.05546e-06, mean_diff=51085.1
+
+Tests most frequently significant:
+- shapiro_wilk: 800
+
+Overall caveats:
+- Statistical significance does not imply practical importance.
+- Small sample sizes should be interpreted cautiously.
+- Chi-square and two-proportion tests are only valid for count-style data.

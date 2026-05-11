@@ -1,0 +1,19 @@
+Data Quality Report
+===================
+Source file: run_034.csv
+Source path: D:\SN NOLTA Paper - Reinforcement learning\Bandit_Gaussian_HeavyTailed_200runs_Results\Output_Each_Run_Data\run_034.csv
+Output subfolder: run_034
+Status: success
+Reference technique: EigenMIX-QL
+Comparison techniques: EAC-TD3, TPN, NASH-QL, HetUp-QL
+Rows: 13
+Columns: 6
+Missing technique cells: 0
+Non-numeric technique cells: 0
+Replicate values detected: no
+
+Rows dropped per comparison:
+- EAC-TD3: 0
+- TPN: 0
+- NASH-QL: 0
+- HetUp-QL: 0

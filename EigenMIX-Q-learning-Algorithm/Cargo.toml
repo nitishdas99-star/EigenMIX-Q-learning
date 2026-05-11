@@ -1,0 +1,32 @@
+[package]
+name = "eigenmix_qlearn"
+version = "0.1.0"
+edition = "2024"
+description = "Deterministic tabular EigenMIX Q-learning with TMIX and covariance-regularized updates."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[features]
+default = ["std"]
+std = []
+parallel = ["dep:rayon"]
+bench = ["dep:criterion"]
+serde = ["dep:serde", "nalgebra/serde-serialize"]
+proptest-heavy = ["dep:proptest"]
+
+[dependencies]
+nalgebra = { version = "0.34", default-features = false, features = ["std"] }
+statrs = "0.18"
+thiserror = "2.0"
+rayon = { version = "1.10", optional = true }
+serde = { version = "1.0", features = ["derive"], optional = true }
+criterion = { version = "0.5", optional = true }
+proptest = { version = "1.5", optional = true }
+
+[dev-dependencies]
+approx = "0.5"
+
+[[bench]]
+name = "trainer_bench"
+harness = false
+required-features = ["bench"]

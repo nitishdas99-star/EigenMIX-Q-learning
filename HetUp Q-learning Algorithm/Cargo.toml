@@ -1,0 +1,30 @@
+[package]
+name = "hetup_q"
+version = "0.1.0"
+edition = "2021"
+description = "Tabular HetUp Q-learning crate scaffold based on the cmplatex reference"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "hetup_q"
+path = "src/lib.rs"
+
+[features]
+default = ["std-rng"]
+std-rng = ["dep:rand_chacha"]
+parallel = ["dep:rayon"]
+serde = ["dep:serde"]
+bench = ["dep:criterion"]
+
+[dependencies]
+criterion = { version = "0.5", optional = true, default-features = false }
+rand = { version = "0.8", default-features = false, features = ["std", "std_rng"] }
+rand_chacha = { version = "0.3", optional = true }
+rayon = { version = "1.10", optional = true }
+serde = { version = "1.0", features = ["derive"], optional = true }
+thiserror = "1.0"
+
+[dev-dependencies]
+approx = "0.5"
+proptest = "1.5"
+rand_chacha = "0.3"

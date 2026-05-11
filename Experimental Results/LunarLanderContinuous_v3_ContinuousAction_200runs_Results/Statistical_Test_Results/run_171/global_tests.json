@@ -1,0 +1,50 @@
+[
+  {
+    "test_name": "friedman_test",
+    "statistic": 13.36585365853659,
+    "raw_p_value": 0.009619853364973223,
+    "corrected_p_value": 0.009619853364973223,
+    "alpha": 0.05,
+    "significant": true,
+    "alternative": "two-sided",
+    "assumptions": "Non-parametric repeated-measures test across techniques.",
+    "notes": "Computed successfully.",
+    "source_file": "run_171.csv"
+  },
+  {
+    "test_name": "repeated_measures_anova",
+    "statistic": 1.0124486576371885,
+    "raw_p_value": 0.4104058944080315,
+    "corrected_p_value": 0.4104058944080315,
+    "alpha": 0.05,
+    "significant": false,
+    "alternative": "two-sided",
+    "assumptions": "Repeated-measures ANOVA assumptions include normality/sphericity.",
+    "notes": "Computed successfully.",
+    "source_file": "run_171.csv"
+  },
+  {
+    "test_name": "chi_square_contingency",
+    "statistic": null,
+    "raw_p_value": null,
+    "corrected_p_value": null,
+    "alpha": 0.05,
+    "significant": false,
+    "alternative": "two-sided",
+    "assumptions": "Only valid for non-negative count/frequency data.",
+    "notes": "Skipped: negative values detected.",
+    "source_file": "run_171.csv"
+  },
+  {
+    "test_name": "two_proportion_z_test",
+    "statistic": null,
+    "raw_p_value": null,
+    "corrected_p_value": null,
+    "alpha": 0.05,
+    "significant": false,
+    "alternative": "two-sided",
+    "assumptions": "Requires successes/trials count data with denominators.",
+    "notes": "Skipped: denominator information not provided in metric-style CSV.",
+    "source_file": "run_171.csv"
+  }
+]
